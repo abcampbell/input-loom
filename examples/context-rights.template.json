@@ -1,0 +1,29 @@
+{
+  "provenance_schema_version": 1,
+  "source": {
+    "url_or_reference": "REPLACE with the original source",
+    "creator": "REPLACE with the chart creator",
+    "underlying_data_source": "REPLACE with the provider or synthetic generator",
+    "acquired_at": null,
+    "synthetic": false,
+    "market_episode_group": null
+  },
+  "rights": {
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "evidence_reference": null,
+    "terms_snapshot_sha256": null,
+    "image_license": "unknown",
+    "underlying_data_terms": "unknown",
+    "annotation_license": "unknown",
+    "local_inference": "unknown",
+    "hosted_inference": "unknown",
+    "training": "unknown",
+    "redistribute_image": "unknown",
+    "redistribute_annotations": "unknown",
+    "redistribute_derived_dataset": "unknown",
+    "attribution": null,
+    "restrictions": []
+  },
+  "notes": "Template only. Replace placeholders and establish rights for each intended use. Do not store credentials or private agreements here. Context is not sent to model adapters automatically."
+}

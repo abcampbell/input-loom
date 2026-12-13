@@ -1,0 +1,1 @@
+Inspect the attached image. What is its dominant color? Answer with the color name and say if you cannot actually see the image. This is an input-path diagnostic, not a chart interpretation task. Do not infer the color from a filename or from a typical example.

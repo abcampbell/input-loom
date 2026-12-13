@@ -1,0 +1,3 @@
+This image is a synthetic diagnostic, not real market data. Describe what is visible; do not give trading advice.
+
+Identify the two main interior lows in the upper price panel and give their approximate bar numbers and values. Compare the second price low with the first. Then compare the values in the lower indicator panel at those same bars. State whether price and indicator move in the same or opposite directions between those points. Cite the visible evidence and say if a value or bar is unclear. Do not infer future performance.

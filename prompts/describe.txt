@@ -1,0 +1,8 @@
+Read this chart using only what is visible in the supplied image.
+
+What price and indicator relationships stand out, and what visible evidence supports each observation? Identify the relevant panel and approximate interval when possible.
+
+Distinguish the plotted series from analyst-added lines, arrows, and other marks. Separate what you can observe from your interpretation of it. If a feature is unclear at this resolution, say so.
+
+Do not assume a named pattern must be present. Do not make a trading recommendation or predict an outcome unless the question explicitly asks for one.
+

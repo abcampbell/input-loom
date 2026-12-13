@@ -1,0 +1,3 @@
+This image is a synthetic diagnostic, not real market data. Describe what is visible; do not give trading advice.
+
+Focus on bars 5 and 10. Give the approximate price and indicator values at each bar. Compare price at bar 10 with price at bar 5, and indicator at bar 10 with indicator at bar 5. State whether those changes have the same or opposite directions. Cite the visible evidence and say if a value is unclear. Do not infer future performance.

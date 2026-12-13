@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "research_ladder": ["1-2B", "4B", "8B", "16B", "32B", "64B", "128B", "larger-open", "closed-baseline"],
+  "notes": "Bands are research targets, not claims that suitable models exist at every exact size. Set exact model IDs, revision, total and active parameter counts, modality support, quantization, and hardware deliberately. Hosted model parameter counts may be undisclosed. No model is downloaded or trained automatically.",
+  "profiles": [
+    {"id": "plumbing", "provider": "fixture", "model": "fixture", "enabled": true, "supports_images": true, "size_band": "fixture", "max_tokens": 1024, "timeout_seconds": 30},
+    {"id": "closed-openai", "provider": "openai", "model": "SET_EXACT_VISION_MODEL_ID", "enabled": false, "supports_images": true, "size_band": "closed-baseline", "parameters_billion": null, "max_tokens": 2048, "timeout_seconds": 120},
+    {"id": "closed-claude", "provider": "anthropic", "model": "SET_EXACT_VISION_MODEL_ID", "enabled": false, "supports_images": true, "size_band": "closed-baseline", "parameters_billion": null, "max_tokens": 2048, "timeout_seconds": 120},
+    {"id": "local-1-2b", "provider": "ollama", "model": "SET_INSTALLED_VISION_MODEL_ID", "enabled": false, "supports_images": true, "size_band": "1-2B", "parameters_billion": null, "quantization": null, "revision": null, "think": "false", "max_tokens": 2048, "timeout_seconds": 240},
+    {"id": "local-4b", "provider": "ollama", "model": "SET_INSTALLED_VISION_MODEL_ID", "enabled": false, "supports_images": true, "size_band": "4B", "parameters_billion": null, "think": "false", "timeout_seconds": 240},
+    {"id": "local-8b", "provider": "ollama", "model": "SET_INSTALLED_VISION_MODEL_ID", "enabled": false, "supports_images": true, "size_band": "8B", "parameters_billion": null, "think": "false", "timeout_seconds": 240},
+    {"id": "local-16b", "provider": "chat", "model": "SET_EXACT_VISION_MODEL_ID", "enabled": false, "supports_images": true, "size_band": "16B", "parameters_billion": null, "timeout_seconds": 240},
+    {"id": "local-32b", "provider": "chat", "model": "SET_EXACT_VISION_MODEL_ID", "enabled": false, "supports_images": true, "size_band": "32B", "parameters_billion": null, "timeout_seconds": 240},
+    {"id": "local-64b", "provider": "chat", "model": "SET_EXACT_VISION_MODEL_ID", "enabled": false, "supports_images": true, "size_band": "64B", "parameters_billion": null, "timeout_seconds": 240},
+    {"id": "local-128b", "provider": "chat", "model": "SET_EXACT_VISION_MODEL_ID", "enabled": false, "supports_images": true, "size_band": "128B", "parameters_billion": null, "timeout_seconds": 240},
+    {"id": "larger-open", "provider": "chat", "model": "SET_EXACT_VISION_MODEL_ID", "enabled": false, "supports_images": true, "size_band": "larger-open", "parameters_billion": null, "timeout_seconds": 240}
+  ]
+}

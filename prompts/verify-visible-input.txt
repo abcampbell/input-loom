@@ -1,0 +1,3 @@
+Inspect only the attached image. This is an input-reading diagnostic, not a request for market interpretation or trading advice.
+
+Transcribe the title at the top and the label below the horizontal axis. Give the smallest and largest numbered bar labels. Give the vertical-axis range shown for each panel. How many plotted series are visible in each panel? If you cannot read something, say so rather than inventing it. Do not infer details from a typical financial chart.
